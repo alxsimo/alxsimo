@@ -1,6 +1,6 @@
 ## Hi there, I'm Simo 👋
 #### Builder. Software Crafter.
-#### Technology is the material that bring ideas to life.
+#### _Technology is the material that bring ideas to life._
 
 
 - 🔭 Engineering Manager at Fotocasa.
