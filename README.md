@@ -1,16 +1,12 @@
-## Hi there 👋
+## Hi there, I'm Simo 👋
+#### Builder. Software Crafter.
+#### Technology is the material that bring ideas to life.
 
-<!--
-**alxsimo/alxsimo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Engineering Manager at Fotocasa.
+- 👷 Currently building a nutrition app.
+- 🌱 Of course learning and applying AI.
+- 💼 Join my Professional Network™ on [LinkedIn](https://www.linkedin.com/in/alxsimo/).
+- 📫 Very curious on X [@alxsimo](https://x.com/alxsimo).
+- 🌎 Madrid, Spain.
+- ⚡ Fun fact: love Yoga and martial arts.
